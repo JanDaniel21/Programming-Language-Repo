@@ -31,7 +31,7 @@
             xNext ← x - fx ÷ dfx
 
             ⍝ Check convergence
-            :If |xNext - x < tol
+            :If (|xNext - x) < tol
                 root ← xNext
                 :Return
             :EndIf
